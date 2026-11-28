@@ -2,20 +2,19 @@ name: CI
 
 on:
   pull_request:
-    types:
-      - opened
-      - edited
-      - reopened
     branches:
       - main
+
+permissions:
+  contents: read
 
 jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 18
           cache: npm
