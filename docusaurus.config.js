@@ -115,6 +115,18 @@ const config = {
               label: 'Privacy Policy',
               href: '/privacy-policy',
             },
+            {
+              label: 'BBS 利用規約',
+              to: '/bbs/terms',
+            },
+            {
+              label: 'BBS コミュニティガイドライン',
+              to: '/bbs/guidelines',
+            },
+            {
+              label: 'BBS プライバシーポリシー',
+              to: '/bbs/privacy',
+            },
           ],
         },
         {
